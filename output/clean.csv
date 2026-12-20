@@ -1,0 +1,17 @@
+date,category,description,amount,payment_method,amount_imputed
+2026-01-02,Food,Groceries at local market,1250.5,UPI,False
+2026-01-03,Transport,Metro card recharge,500.0,Card,False
+2026-01-05,Utilities,Electricity bill,1830.0,Net Banking,False
+2026-01-07,Food,Restaurant dinner,890.0,Card,False
+2026-01-08,Entertainment,Movie tickets,1500.0,UPI,True
+2026-01-10,Health,Pharmacy medicines,420.75,Unknown,False
+2026-01-12,Transport,Cab to airport,760.0,UPI,False
+2026-01-14,Uncategorized,Stationery items,150.0,Cash,False
+2026-01-15,Shopping,Running shoes,2499.0,Card,False
+2026-01-18,Entertainment,Concert pass,1500.0,Card,False
+2026-01-20,Health,Doctor consultation,810.38,UPI,True
+2026-01-22,Shopping,T-shirt,2499.0,Card,True
+2026-01-25,Food,Weekly groceries,980.0,UPI,False
+2026-01-28,Utilities,Internet bill,999.0,Net Banking,False
+2026-01-30,Transport,Fuel refill,2000.0,Card,False
+2026-01-31,Health,Gym membership,1200.0,Card,False

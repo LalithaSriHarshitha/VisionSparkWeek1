@@ -1,0 +1,81 @@
+test_all_amounts_missing_drops_rows (test_expense_analysis.TestBoundaryCases.test_all_amounts_missing_drops_rows) ... ok
+test_all_rows_duplicates (test_expense_analysis.TestBoundaryCases.test_all_rows_duplicates) ... ok
+test_category_with_no_valid_amount_uses_overall_median (test_expense_analysis.TestBoundaryCases.test_category_with_no_valid_amount_uses_overall_median) ... ok
+test_empty_dataframe (test_expense_analysis.TestBoundaryCases.test_empty_dataframe) ... ok
+test_empty_dataframe_chart_still_renders (test_expense_analysis.TestBoundaryCases.test_empty_dataframe_chart_still_renders) ... ok
+test_invalid_date_dropped (test_expense_analysis.TestBoundaryCases.test_invalid_date_dropped) ... ok
+test_missing_column_raises (test_expense_analysis.TestBoundaryCases.test_missing_column_raises) ... ok
+test_missing_file_raises (test_expense_analysis.TestBoundaryCases.test_missing_file_raises) ... ok
+test_negative_and_text_amounts_imputed (test_expense_analysis.TestBoundaryCases.test_negative_and_text_amounts_imputed) ... ok
+test_single_record (test_expense_analysis.TestBoundaryCases.test_single_record) ... ok
+test_very_large_amount (test_expense_analysis.TestBoundaryCases.test_very_large_amount) ... ok
+test_whitespace_only_values_treated_as_missing (test_expense_analysis.TestBoundaryCases.test_whitespace_only_values_treated_as_missing) ... ok
+test_zero_amount_kept (test_expense_analysis.TestBoundaryCases.test_zero_amount_kept)
+0 is a valid (free) expense, not missing. ... ok
+test_amounts_are_positive_numbers (test_expense_analysis.TestNormalCases.test_amounts_are_positive_numbers) ... ok
+test_case_variant_duplicate_removed (test_expense_analysis.TestNormalCases.test_case_variant_duplicate_removed)
+'food' and 'Food' versions of the same entry count as one. ... ok
+test_categories_standardised (test_expense_analysis.TestNormalCases.test_categories_standardised) ... ok
+test_category_totals_match_hand_calculation (test_expense_analysis.TestNormalCases.test_category_totals_match_hand_calculation) ... ok
+test_dataset_meets_requirements (test_expense_analysis.TestNormalCases.test_dataset_meets_requirements)
+At least 12 records, with missing values and duplicates. ... ok
+test_full_pipeline_writes_outputs (test_expense_analysis.TestNormalCases.test_full_pipeline_writes_outputs) ... ok
+test_imputation_uses_category_median (test_expense_analysis.TestNormalCases.test_imputation_uses_category_median) ... ok
+test_no_duplicates_after_cleaning (test_expense_analysis.TestNormalCases.test_no_duplicates_after_cleaning) ... ok
+test_no_missing_values_after_cleaning (test_expense_analysis.TestNormalCases.test_no_missing_values_after_cleaning) ... ok
+test_quality_report (test_expense_analysis.TestNormalCases.test_quality_report) ... ok
+test_row_with_missing_date_dropped (test_expense_analysis.TestNormalCases.test_row_with_missing_date_dropped) ... ok
+test_summary_stats_match_numpy (test_expense_analysis.TestNormalCases.test_summary_stats_match_numpy) ... ok
+test_totals_sorted_descending (test_expense_analysis.TestNormalCases.test_totals_sorted_descending) ... ok
+test_totals_sum_equals_clean_sum (test_expense_analysis.TestNormalCases.test_totals_sum_equals_clean_sum) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.481s
+
+OK
+============================================================
+RAW DATA QUALITY REPORT
+============================================================
+Rows in raw file        : 20
+Exact duplicate rows    : 2
+Non-numeric amounts     : 1
+Negative amounts        : 1
+Missing values per column:
+  date            : 1
+  category        : 1
+  description     : 0
+  amount          : 1
+  payment_method  : 1
+
+============================================================
+CLEANING RESULT
+============================================================
+Rows after cleaning     : 16  (removed 4)
+Amounts imputed         : 3
+
+============================================================
+CATEGORY-WISE TOTALS
+============================================================
+     category   total  count    mean
+     Shopping 4998.00      2 2499.00
+    Transport 3260.00      3 1086.67
+         Food 3120.50      3 1040.17
+Entertainment 3000.00      2 1500.00
+    Utilities 2829.00      2 1414.50
+       Health 2431.13      3  810.38
+Uncategorized  150.00      1  150.00
+
+============================================================
+OVERALL STATISTICS (NumPy)
+============================================================
+  count  : 16
+  total  : 19788.63
+  mean   : 1236.79
+  median : 1099.5
+  std    : 697.74
+  min    : 150.0
+  max    : 2499.0
+
+Saved: <temp>\clean.csv
+Saved: <temp>\category_totals.csv
+Saved: <temp>\category_totals.png
